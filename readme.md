@@ -18,6 +18,9 @@ Casually browsing the repo via GitHub or Codeberg is a pretty horrible experienc
 
 [![Netlify Status](https://api.netlify.com/api/v1/badges/ce672a1b-0278-4a17-939a-7994617dca04/deploy-status)](https://app.netlify.com/projects/wallpapers-makccr/deploys)
 
+## Slackware Package 
+As of Thanksgiving 2026 there is now a [package on Slackware](https://slackbuilds.org/repository/15.0/desktop/makc-wallpapers/) created by [Antonio Leal](https://github.com/antonioleal). The package places all images in `/usr/share/wallpapers` so that they can be easily discovered by xscreensaver, KDE & others. 
+
 ## Installation & Usage
 This repo is structured for convenience—especially for scripts or terminal-based setups. To clone the latest version of the wallpapers **without the full git history**, run:
 ```bash
